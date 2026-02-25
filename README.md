@@ -1,73 +1,207 @@
-# React + TypeScript + Vite
+🐾 PetHealth Lite
+Sistema Simplificado de Gestão para Clínica Veterinária
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+👥 Equipe: Kauane & Emerson Bayonetta
+🎓 Curso: Técnico em Desenvolvimento de Sistemas – RPV 2026
+📚 Disciplina: Metodologias Ágeis
+⏱️ Duração da Avaliação: 4 horas
 
-Currently, two official plugins are available:
+📌 Sobre o Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O PetHealth Lite é um MVP (Minimum Viable Product) desenvolvido para organizar o fluxo básico de atendimento da clínica veterinária PetHealth.
 
-## React Compiler
+O sistema permite:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Cadastro de animais e tutores
 
-## Expanding the ESLint configuration
+Agendamento de consultas com médico veterinário fixo
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Visualização/listagem de pacientes cadastrados
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Navegação simples via dashboard
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+O projeto foi planejado e executado utilizando Metodologias Ágeis no GitHub, com organização de backlog, sprints e quadro Kanban.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🧠 Metodologia Ágil Aplicada
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+O planejamento foi realizado diretamente no GitHub, utilizando:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+✅ GitHub Projects (Kanban)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Quadro com colunas:
+
+📝 Todo
+
+🚧 In Progress
+
+✅ Done
+
+Cada funcionalidade desenvolvida foi movida para Done após conclusão.
+
+📋 Estrutura do Backlog
+
+Foram criadas 15 User Stories (Issues) seguindo o padrão:
+
+Como [tipo de usuário], quero [objetivo], para que [benefício].
+
+Cada Issue contém critérios de aceite.
+
+🏁 Organização das Sprints
+🚀 Sprint 1 – Cadastro de Pacientes
+
+Objetivo: Implementar cadastro e persistência de pets e tutores.
+
+Criar formulário de cadastro de pet
+
+Criar cadastro de tutor
+
+Validar dados com Zod
+
+Persistir dados no LocalStorage
+
+Confirmar cadastro com feedback visual
+
+🩺 Sprint 2 – Fluxo de Consultas
+
+Objetivo: Implementar agendamento com médico fixo.
+
+Criar formulário de consulta
+
+Criar objeto estático do médico
+
+Associar consulta a um pet
+
+Validar formulário
+
+Persistir consultas
+
+📊 Sprint 3 – Navegação e Dashboard
+
+Objetivo: Implementar navegação e visualização de dados.
+
+Criar Home com cards de navegação
+
+Criar rota de Pets
+
+Criar rota de Consultas
+
+Criar rota de Listagem
+
+Exibir tabela/lista de pets cadastrados
+
+💻 Tecnologias Utilizadas
+
+⚛️ React
+
+🔀 React Router DOM
+
+📝 React Hook Form
+
+🛡️ Zod (validação)
+
+💾 LocalStorage (persistência)
+
+🎨 Componentização
+
+🗂️ GitHub Projects (Kanban)
+
+🏁 GitHub Milestones (Sprints)
+
+🏗️ Estrutura de Telas
+🏠 Home
+
+Cards de navegação para:
+
+Cadastro de Pets
+
+Consultas
+
+Listagem
+
+🐶 Página 1 – Pets
+
+Cadastro de Animal
+
+Cadastro de Tutor
+
+Persistência no LocalStorage
+
+🩺 Página 2 – Consultas
+
+Formulário de consulta
+
+Médico fixo (objeto estático no código)
+
+Associação da consulta a um pet cadastrado
+
+📋 Página 3 – Listagem
+
+Tabela ou lista
+
+Exibição de todos os pets cadastrados
+
+📂 Estrutura de Pastas (Sugestão)
+src/
+ ├── components/
+ ├── pages/
+ │     ├── Home.jsx
+ │     ├── Pets.jsx
+ │     ├── Consultas.jsx
+ │     └── Listagem.jsx
+ ├── routes/
+ ├── services/
+ ├── utils/
+ └── App.jsx
+💾 Persistência de Dados
+
+Os dados de Pets e Consultas são armazenados no LocalStorage
+
+O Médico Veterinário é um objeto fixo no código
+
+Exemplo:
+
+const medicoFixo = {
+  nome: "Dr. João Silva",
+  especialidade: "Clínico Geral Veterinário"
+};
+📐 Critérios Atendidos
+Critério	Status
+15 User Stories com critérios de aceite	✅
+Organização com Milestones	✅
+Kanban atualizado	✅
+Rotas React	✅
+React Hook Form	✅
+Validação com Zod	✅
+Uso correto de LocalStorage	✅
+Médico fixo implementado	✅
+🔎 Como Executar o Projeto
+npm install
+npm run dev
+🔗 Repositório
+
+📌 O repositório é público conforme solicitado pelo professor.
+📤 O link será enviado conforme instruções de entrega.
+
+📊 Observação Importante
+
+O histórico de commits demonstra:
+
+Planejamento antes da codificação
+
+Evolução incremental por Sprint
+
+Uso real de metodologia ágil
+
+Movimentação contínua no Kanban
+
+✨ Considerações Finais
+
+O projeto foi desenvolvido seguindo princípios de:
+
+Organização
+
+Planejamento ágil
+
+Entrega incremental
+
+Código limpo e componentizado
